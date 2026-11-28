@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Anish
 - 👀 I’m interested in Coding & exploring new skills.
-- 🌱 I’m currently learning Golang / GenAI (langchain) & Developing projects on it
+- 🌱 I’m currently learning Golang / GenAI (langchain) & Developing projects on Data Engineering 
 - 💞️ I’m looking to collaborate on related project.
 - 📫 reach me out -anishku1686@gmail.com
 
